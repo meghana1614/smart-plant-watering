@@ -1,1 +1,1 @@
-smart plant watering.
+Smart Plant Watering.
